@@ -1,0 +1,1 @@
+For portability reasons we have put the documentation in markdown format in the source directory. Please see the [Documentation](https://github.com/gtrll/piper/blob/master/doc/index.md) page.
